@@ -1,0 +1,44 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+.data-labels {
+    margin-top: 100px;
+    font-size: 14px;
+    color: #555;
+}
+
+.bar {
+    fill: #69b3a2;
+    transition: fill 0.3s;
+}
+
+.bar:hover {
+    fill: #40a286;
+}
+
+.axis text {
+    font-size: 12px;
+    fill: #333;
+}
+
+.axis path,
+.axis line {
+    stroke: #ccc;
+}
+
+/* data labels on bars */
+.label {
+    font-size: 12px;
+    fill: #000;
+}
+
